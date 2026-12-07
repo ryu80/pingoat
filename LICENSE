@@ -1,0 +1,53 @@
+Pingoat — Freeware License
+
+Copyright (c) 2026 ryu80 (github.com/ryu80). All rights reserved.
+
+Pingoat ("the Software") is freeware: it is free to use, but it is not open
+source. The Software is licensed, not sold. By downloading, installing or
+using it you accept the terms below.
+
+1. Use
+   You may use the Software free of charge, for personal, professional and
+   business purposes, on any number of computers, by any number of users.
+
+2. Redistribution
+   You may redistribute the Software only as the original, unmodified
+   release archive published by the author on the Releases page of the
+   Pingoat project (github.com/ryu80), free of charge, with this license
+   included. Its integrity can be checked with the SHA-256 hash published
+   together with each release.
+   You may not sell the Software, charge any fee for it, rent or lease it,
+   or distribute modified, repackaged or partial copies of it.
+
+3. Restrictions
+   You may not modify, translate, adapt or create derivative works of the
+   Software, and you may not decompile, disassemble or otherwise reverse
+   engineer it, except to the extent that applicable law expressly permits
+   it notwithstanding this limitation. You may not remove or alter any
+   copyright notice, this license or the author's name.
+
+4. Ownership
+   The Software, including its code, images and documentation, is and
+   remains the property of the author. All rights not expressly granted in
+   this license are reserved.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+   The results shown by the Software (response times, failures, exports)
+   are provided for information and must be verified by the user before
+   relying on them.
+
+6. Limitation of liability
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Termination
+   This license ends automatically if you do not comply with its terms. You
+   must then stop using the Software and delete all copies of it.
+
+For any use not covered by this license (for example a different kind of
+distribution), contact the author: github.com/ryu80
