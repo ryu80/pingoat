@@ -6,7 +6,7 @@ Pingoat is a free, portable network monitor for Windows. It checks many hosts an
 
 It's built for technicians during an activity — a migration, a maintenance window, a fault investigation — who need to see at a glance what is reachable, how fast it answers, and the exact moment it stopped.
 
-<!-- Add a screenshot of the main window here, e.g. ![Pingoat](screenshots/main-window.png) -->
+![Pingoat main window: six monitors in two folders, each with its response-time chart](docs/main-window.png)
 
 ---
 
@@ -27,6 +27,20 @@ It's built for technicians during an activity — a migration, a maintenance win
 - **Built-in help** in English and Italian
 - **Portable**: one folder, no installation, settings and logs kept next to the program
 - **No telemetry**: Pingoat only contacts the destinations you monitor
+
+## Screenshots
+
+**Failures and pauses on the real time axis** — above, a monitor paused for about 40 seconds; below, a ping whose timeout is just above the normal response time, so every late answer is a red bar:
+
+![Two monitor cards: a pause in the chart, and red bars for lost packets](docs/chart-loss-and-pause.png)
+
+| New monitor (HTTPS) | Settings → Destinations |
+|---|---|
+| <img src="docs/new-monitor-panel.png" alt="New monitor form for an HTTPS check" width="250"> | <img src="docs/settings-destinations.png" alt="Saved destinations organized in folders" width="560"> |
+
+| Importing destinations from CSV | Settings → General |
+|---|---|
+| <img src="docs/import-destinations-csv.png" alt="Import CSV dialog with a syntax check" width="420"> | <img src="docs/settings-general.png" alt="Text size with live chart preview, and the debug log option" width="560"> |
 
 ## Requirements
 
