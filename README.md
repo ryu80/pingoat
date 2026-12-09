@@ -6,13 +6,13 @@ Pingoat is a free, portable network monitor for Windows. It checks many hosts an
 
 It's built for technicians during an activity — a migration, a maintenance window, a fault investigation — who need to see at a glance what is reachable, how fast it answers, and the exact moment it stopped.
 
-![Pingoat main window: six monitors in two folders, each with its response-time chart](docs/main-window.png)
+![Pingoat main window: six monitors in two folders, each entry with its statistics and its response-time chart on the same row](docs/main-window.png)
 
 ---
 
 ## Features
 
-- **Many monitors at once**, each with its own response-time chart, statistics and log
+- **Many monitors at once**, each on one compact row: its entry (settings and statistics) on the left, its response-time chart on the right; the row height is adjustable
 - **Five kinds of check**
   - **Ping (ICMP)** — packet size, Don't Fragment
   - **TCP** — is a port open (full handshake, then immediate reset — no data sent)
@@ -32,7 +32,7 @@ It's built for technicians during an activity — a migration, a maintenance win
 
 **Failures and pauses on the real time axis** — above, a monitor paused for about 40 seconds; below, a ping whose timeout is just above the normal response time, so every late answer is a red bar:
 
-![Two monitor cards: a pause in the chart, and red bars for lost packets](docs/chart-loss-and-pause.png)
+![Two chart rows: a pause in the chart, and red bars for lost packets](docs/chart-loss-and-pause.png)
 
 | New monitor (HTTPS) | Settings → Destinations |
 |---|---|
@@ -65,7 +65,7 @@ To update, extract the new version into a new folder and copy `pingoat-settings.
 
 1. Choose the **Monitor type**, type a host name or IP, press **+ Add monitor**.
 2. Watch the chart: the blue line is the response time, colored bars are failures.
-3. Use **Pause**, **Zoom In**, **Log**, **Export** on each monitor — or **Pause All / Export all** for everything.
+3. Use the small buttons next to each chart (**Pause**, **Zoom**, **Log**, **Export**, **Failures**) — or **Pause All / Export all** for everything.
 4. Press **Help (F1)** for the full documentation.
 
 ## Colors at a glance
