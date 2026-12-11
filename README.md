@@ -2,7 +2,7 @@
 
 **Watch many network destinations at once — and see exactly when, and how, something went wrong.**
 
-Pingoat is a free, portable network monitor for Windows. It checks many hosts and services side by side (Ping, TCP ports, HTTP/HTTPS, DNS), draws a real-time chart for each one, colors every failure by its kind, and keeps a complete log on disk.
+Pingoat is a free network monitor for Windows that needs no installation. It checks many hosts and services side by side (Ping, TCP ports, HTTP/HTTPS, DNS), draws a real-time chart for each one, colors every failure by its kind, and keeps a complete log on disk.
 
 It's built for technicians during an activity — a migration, a maintenance window, a fault investigation — who need to see at a glance what is reachable, how fast it answers, and the exact moment it stopped.
 
@@ -25,7 +25,7 @@ It's built for technicians during an activity — a migration, a maintenance win
 - **Organize**: folders for the running monitors, a saved list of destinations (with CSV import), and saved monitors you can start on a whole group of destinations with one click
 - **Logs and exports**: complete logs on disk (millisecond timestamps), export of one monitor, a folder or everything into a single zip, with a summary (CSV for Excel + text)
 - **Built-in help** in English and Italian
-- **Portable**: one folder, no installation, settings and logs kept next to the program
+- **No installation**: a single program, also from a shared folder; settings and logs are kept for each Windows user (in `%LOCALAPPDATA%\Pingoat`, or where you choose), with automatic cleanup of old logs
 - **No telemetry**: Pingoat only contacts the destinations you monitor
 
 ## Screenshots
@@ -40,7 +40,11 @@ It's built for technicians during an activity — a migration, a maintenance win
 
 | Importing destinations from CSV | Settings → General |
 |---|---|
-| <img src="docs/import-destinations-csv.png" alt="Import CSV dialog with a syntax check" width="420"> | <img src="docs/settings-general.png" alt="Text size with live chart preview, and the debug log option" width="560"> |
+| <img src="docs/import-destinations-csv.png" alt="Import CSV dialog with a syntax check" width="420"> | <img src="docs/settings-general.png" alt="Settings file location, and text size with live chart preview" width="560"> |
+
+| Settings → Logging |
+|---|
+| <img src="docs/settings-logging.png" alt="Logs folder, automatic cleanup by size and age, and the debug log option" width="560"> |
 
 ## Requirements
 
@@ -55,11 +59,13 @@ It's built for technicians during an activity — a migration, a maintenance win
    Get-FileHash .\<downloaded zip> -Algorithm SHA256
    ```
    The hash must match the one in the release notes.
-3. Extract the zip anywhere (e.g. a folder in Documents, or a USB stick) and run `Pingoat-X.Y.Z.exe`.
+3. Extract the zip anywhere (e.g. a folder in Documents, or a shared folder) and run `Pingoat-X.Y.Z.exe`.
 
 > **Windows SmartScreen** may show "Windows protected your PC" because the program is not code-signed. Click **More info → Run anyway**. If in doubt, check the SHA-256 hash first.
 
-To update, extract the new version into a new folder and copy `pingoat-settings.json` from the old one to keep your settings.
+To update, extract the new version and run it: settings and logs stay in `%LOCALAPPDATA%\Pingoat` (or wherever you chose in Settings).
+
+> **Coming from 0.31.x or older:** those versions kept `pingoat-settings.json` next to the program. Pingoat now starts with empty settings: open **Settings → Import…** on the old file, then **Save**, to bring back your proxies, destinations and saved monitors.
 
 ## Quick start
 
@@ -96,4 +102,4 @@ Pingoat is **freeware** by [ryu80](https://github.com/ryu80): free to use, also 
 
 ## Feedback
 
-Bug reports and suggestions are welcome in **[Issues](../../issues)**. When reporting a problem, please include the Pingoat version (shown under the goat and in the window title) and, if possible, the debug log (*Settings → General → Write a debug log*).
+Bug reports and suggestions are welcome in **[Issues](../../issues)**. When reporting a problem, please include the Pingoat version (shown under the goat and in the window title) and, if possible, the debug log (*Settings → Logging → Write a debug log*).
