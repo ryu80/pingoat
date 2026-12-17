@@ -14,7 +14,7 @@ It's built for technicians during an activity — a migration, a maintenance win
 
 - **Many monitors at once**, each on one compact row: its entry (settings and statistics) on the left, its response-time chart on the right; the row height is adjustable
 - **Five kinds of check**
-  - **Ping (ICMP)** — packet size, Don't Fragment
+  - **Ping (ICMP)** — packet size, Don't Fragment, TTL (a "TTL expired" names the router that answered)
   - **TCP** — is a port open (full handshake, then immediate reset — no data sent)
   - **HTTP / HTTPS** — method, path, expected status, optional regex on the body
   - **DNS** — its own DNS client, A/AAAA/CNAME/MX/TXT/NS/SOA/PTR, UDP or TCP
